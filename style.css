@@ -1,0 +1,139 @@
+/* CSS RESET */
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: antiquewhite;
+}
+.navigasyon{
+    background-color: rgb(99, 98, 98);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+}
+.linkler{
+    display: flex;
+    gap: 20px;
+    
+}
+.linkler a{
+    color: white;
+    text-decoration: none;
+
+}
+.kart{
+    font-size: 20px;
+    border: 2px solid black;
+    padding: 5px;
+    margin: 100px 30px 10px; 
+    
+}
+.kart2{
+    border: 2px dashed red;
+    width: 100px;
+    margin: 0 auto;
+    width: min-content;
+
+}
+.kart3{
+    background-color: red;
+    border: 3px solid purple;
+    margin-top: 30px;
+}
+.block{
+    border: 2px solid white;
+    color: aliceblue;
+    margin: 10px;
+    display: inline;
+}
+.kart4{
+    background-color: goldenrod;
+    padding: 20px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+
+
+}
+.el{
+    color: white;
+    background-color: purple;
+    height: min-content;
+    width: min-content;
+    padding: 5px;
+   
+}
+.kart5{
+    background-color: cadetblue;
+    margin-top: 30px;
+    padding: 20px;
+    display: flex;
+    height: 300px;
+    justify-content: center;
+    align-items:center;
+    gap: 10px;
+    
+
+}.kart6{
+    display: flex;
+    background-color: orangered;
+    margin-top: 20px;
+    padding: 0;
+
+    justify-content: space-between;
+
+}
+.kart7{
+    display: flex;
+    background-color: rgb(71, 177, 74);
+    margin-top: 20px;
+    padding: 0;
+
+    justify-content:space-around;
+}
+.kart8{
+    display: flex;
+    background-color: rgb(43, 95, 163);
+    margin-top: 20px;
+    padding: 0;
+
+    justify-content:space-evenly;
+}
+.kart9{
+    display: flex;
+    background-color: chocolate;
+    padding: 20px;
+    height: 400px;
+    flex-direction: column;
+    gap: 10px;
+
+    align-items: center;
+    justify-content: center;
+
+}
+.kart10{
+    display: flex;
+    overflow: scroll;
+    background-color: rgb(122, 180, 245);
+    padding: 20px;
+    gap: 20px;
+}
+.kart11{
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+    background-color:greenyellow;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+
